@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SC Flotte — Assistance</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #1a1a2e; background: #f8fafc; line-height: 1.6; }
+    .header { background: #1e3a5f; color: #fff; padding: 48px 24px; text-align: center; }
+    .header h1 { font-size: 32px; font-weight: 900; margin-bottom: 8px; }
+    .header p { font-size: 16px; color: #8f9eb5; }
+    .container { max-width: 680px; margin: 0 auto; padding: 40px 24px; }
+    section { background: #fff; border-radius: 12px; border: 1px solid #e5e7eb; padding: 32px; margin-bottom: 24px; }
+    h2 { font-size: 20px; font-weight: 800; color: #1e3a5f; margin-bottom: 16px; }
+    p { margin-bottom: 12px; color: #374151; }
+    a { color: #1a56db; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .contact-btn { display: inline-block; background: #1e3a5f; color: #fff; padding: 12px 28px; border-radius: 8px; font-weight: 700; font-size: 15px; margin-top: 8px; }
+    .contact-btn:hover { background: #2a4d7a; text-decoration: none; }
+    .footer { text-align: center; padding: 32px 24px; color: #9ca3af; font-size: 13px; }
+    .privacy h3 { font-size: 16px; font-weight: 700; color: #1e3a5f; margin-top: 20px; margin-bottom: 8px; }
+    .privacy p { font-size: 14px; color: #4b5563; }
+    .privacy ul { margin: 8px 0 12px 20px; font-size: 14px; color: #4b5563; }
+    .privacy li { margin-bottom: 4px; }
+    .update { font-size: 13px; color: #9ca3af; margin-top: 16px; font-style: italic; }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>SC Flotte</h1>
+    <p>Application de suivi de flotte — S&eacute;curit&eacute; Civile</p>
+  </div>
+
+  <div class="container">
+
+    <!-- App Description -->
+    <section>
+      <h2>A propos de l'application</h2>
+      <p>SC Flotte est une application iOS de gestion de flotte a&eacute;ronautique d&eacute;velopp&eacute;e pour les &eacute;quipes au sol de la S&eacute;curit&eacute; Civile (DGSCGC).</p>
+      <p>Elle permet de suivre en temps r&eacute;el l'&eacute;tat des a&eacute;ronefs, les vols planifi&eacute;s, les t&acirc;ches de maintenance, les consignes de vacation et la communication entre &eacute;quipes.</p>
+    </section>
+
+    <!-- Contact -->
+    <section>
+      <h2>Nous contacter</h2>
+      <p>Pour toute question, signalement de bug ou demande d'assistance, contactez-nous par email :</p>
+      <a href="mailto:chatbusiness30@gmail.com" class="contact-btn">chatbusiness30@gmail.com</a>
+      <p style="margin-top: 16px; font-size: 14px; color: #6b7280;">Nous nous effor&ccedil;ons de r&eacute;pondre sous 48 heures.</p>
+    </section>
+
+    <!-- Privacy Policy -->
+    <section class="privacy" id="privacy">
+      <h2>Politique de confidentialit&eacute;</h2>
+
+      <h3>Donn&eacute;es collect&eacute;es</h3>
+      <p>SC Flotte collecte uniquement les donn&eacute;es n&eacute;cessaires au fonctionnement du service :</p>
+      <ul>
+        <li>Adresse email (pour l'authentification)</li>
+        <li>Donn&eacute;es op&eacute;rationnelles saisies par l'utilisateur (statut a&eacute;ronefs, vols, maintenance, notes)</li>
+        <li>Messages de chat &eacute;chang&eacute;s entre membres de l'&eacute;quipe</li>
+      </ul>
+
+      <h3>Utilisation des donn&eacute;es</h3>
+      <p>Les donn&eacute;es sont utilis&eacute;es exclusivement pour le fonctionnement de l'application. Elles ne sont ni vendues, ni partag&eacute;es avec des tiers, ni utilis&eacute;es &agrave; des fins publicitaires.</p>
+
+      <h3>Stockage et s&eacute;curit&eacute;</h3>
+      <p>Les donn&eacute;es sont stock&eacute;es sur les serveurs Firebase (Google Cloud Platform) avec chiffrement en transit et au repos. L'acc&egrave;s est restreint aux utilisateurs authentifi&eacute;s via les r&egrave;gles de s&eacute;curit&eacute; Firestore.</p>
+
+      <h3>Suppression des donn&eacute;es</h3>
+      <p>Vous pouvez demander la suppression de votre compte et de toutes vos donn&eacute;es en nous contactant &agrave; l'adresse <a href="mailto:chatbusiness30@gmail.com">chatbusiness30@gmail.com</a>. La suppression sera effectu&eacute;e sous 30 jours.</p>
+
+      <h3>Cookies et tracking</h3>
+      <p>L'application n'utilise pas de cookies, ne contient pas de publicit&eacute; et n'int&egrave;gre aucun outil de tracking ou d'analyse comportementale.</p>
+
+      <h3>Services tiers</h3>
+      <p>L'application utilise les services suivants :</p>
+      <ul>
+        <li><strong>Firebase Authentication</strong> — pour la gestion des comptes utilisateurs</li>
+        <li><strong>Cloud Firestore</strong> — pour le stockage des donn&eacute;es en temps r&eacute;el</li>
+      </ul>
+      <p>Ces services sont soumis &agrave; la <a href="https://policies.google.com/privacy" target="_blank">politique de confidentialit&eacute; de Google</a>.</p>
+
+      <h3>Contact</h3>
+      <p>Pour toute question relative &agrave; la protection de vos donn&eacute;es : <a href="mailto:chatbusiness30@gmail.com">chatbusiness30@gmail.com</a></p>
+
+      <p class="update">Derni&egrave;re mise &agrave; jour : 30 mars 2026</p>
+    </section>
+
+  </div>
+
+  <div class="footer">
+    &copy; 2026 SC Flotte — Tous droits r&eacute;serv&eacute;s
+  </div>
+
+</body>
+</html>
